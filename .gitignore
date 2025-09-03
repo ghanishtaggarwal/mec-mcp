@@ -1,0 +1,34 @@
+# Node.js
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+
+# Dependency directories
+package-lock.json
+
+# Build output
+/dist
+
+# Misc
+*.swp
+*.swo
+
+# Ignore test output
+coverage/
+
+# Ignore database files
+data/
+
+# Ignore public assets
+public/

@@ -1,0 +1,42 @@
+{
+  "name": "mec-mcp-service",
+  "version": "1.0.0",
+  "description": "Monetized MCP service for premium data access",
+  "main": "src/server/api-server.js",
+  "type": "module",
+  "bin": {
+    "my-data-mcp": "./src/mcp/mcp-server.js"
+  },
+  "scripts": {
+    "start": "node src/server/api-server.js",
+    "dev": "nodemon src/server/api-server.js",
+    "mcp": "node src/mcp/mcp-server.js",
+    "setup-db": "node scripts/setup-database.js",
+    "setup-pinecone": "node scripts/setup-pinecone.js",
+    "dev-all": "concurrently \"npm run dev\" \"npm run mcp\"",
+    "load-data": "node scripts/load-sample-data.js"
+  },
+  "keywords": ["mcp", "data-service", "ai", "claude-code"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@pinecone-database/pinecone": "^2.0.0",
+    "express": "^4.18.0",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.0",
+    "stripe": "^14.0.0",
+    "pg": "^8.11.0",
+    "dotenv": "^16.0.0",
+    "winston": "^3.10.0",
+    "uuid": "^9.0.0",
+    "rate-limiter-flexible": "^4.0.0",
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0",
+    "concurrently": "^8.0.0"
+  }
+}
